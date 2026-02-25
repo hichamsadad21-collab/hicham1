@@ -1,0 +1,40 @@
+h1{
+    color: blue;
+}
+h2{
+    color: rgb(110, 31, 31);
+}
+h3{
+    color: brown;
+}
+h4{
+    color: rgb(12, 13, 14);
+}
+h5{
+    color: chartreuse;
+}
+h6{
+    color: crimson;
+}
+.premierp{
+    color: aqua;
+}
+.h{
+    color: orange;
+}
+.o{
+    color: dodgerblue;
+}
+.y{
+    color: purple;
+}
+.sadad{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.hicham{
+    width: 500px;
+    height: 500px;
+    
+}
